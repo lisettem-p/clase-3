@@ -1,0 +1,14 @@
+'crea una estructura en html solamente con css, en donde sea una pagina web con 
+el titulo 'Full repuestos Lisette Mora', una barra de navegacion con los link de 
+'Categorias', 'Marcas' y 'Informacion', en main que contenga categorias en donde 
+esten organizadas horizontal en donde cada imagenes con un pie de 'Limpieza', 
+'Repuestos' y 'Marcas' , mas abajo que sea la seccion de marcas en donde sea iconos 
+de cada marca con su respectivo nombre y los iconos se puedan despazar y en footer 
+agregar la informacion como direccion, correo y telefono.  Un index que sea facil de 
+entender con sus respectivos comentarios de que cosa hace cada uno, a y que el 
+estilo este en un documento aparte que se llame 'estilo.css'.'
+
+‘cómo hacer para que la barra de navegación aparezca siempre’
+
+
+‘como hacer para que la sección de marcas se desplace con una barra horizontal’
